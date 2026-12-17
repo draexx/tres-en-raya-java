@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Tests](https://github.com/draexx/tres-en-raya-java/actions/workflows/tests.yml/badge.svg)](https://github.com/draexx/tres-en-raya-java/actions/workflows/tests.yml)
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/b046ba29bd584e4e9bb731132ba27405)](https://app.codacy.com/gh/draexx/tres-en-raya-java/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/1970fe70ec26472bae0df79ff6686950)](https://app.codacy.com/gh/draexx/tres-en-raya-java/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 [![Release](https://img.shields.io/github/v/release/draexx/tres-en-raya-java)](https://github.com/draexx/tres-en-raya-java/releases)
 
 Implementación orientada a objetos del clásico juego **Tres en Raya**, desarrollada en **Java** con interfaz gráfica en **JavaFX**, pruebas unitarias en **JUnit 5** y gestión de construcción con **Gradle**.
