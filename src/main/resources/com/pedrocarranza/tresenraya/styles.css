@@ -1,0 +1,47 @@
+.raiz {
+    -fx-background-color: #f4f4f9;
+}
+
+#estado-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.casilla {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.casilla:hover {
+    -fx-background-color: #e8e8f0;
+}
+
+.casilla:disabled {
+    -fx-opacity: 1.0;
+}
+
+.simbolo-x {
+    -fx-text-fill: #d32f2f;
+}
+
+.simbolo-o {
+    -fx-text-fill: #1976d2;
+}
+
+#btn-reiniciar {
+    -fx-font-size: 14px;
+    -fx-padding: 8px 24px;
+    -fx-background-color: #4caf50;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+}
+
+#btn-reiniciar:hover {
+    -fx-background-color: #43a047;
+}
