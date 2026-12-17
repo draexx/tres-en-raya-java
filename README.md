@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Tests](https://github.com/draexx/tres-en-raya-java/actions/workflows/tests.yml/badge.svg)](https://github.com/draexx/tres-en-raya-java/actions/workflows/tests.yml)
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/CODACY_PROJECT_ID)](https://app.codacy.com/gh/draexx/tres-en-raya-java/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/b046ba29bd584e4e9bb731132ba27405)](https://app.codacy.com/gh/draexx/tres-en-raya-java/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 [![Release](https://img.shields.io/github/v/release/draexx/tres-en-raya-java)](https://github.com/draexx/tres-en-raya-java/releases)
 
 Implementación orientada a objetos del clásico juego **Tres en Raya**, desarrollada en **Java** con interfaz gráfica en **JavaFX**, pruebas unitarias en **JUnit 5** y gestión de construcción con **Gradle**.
@@ -15,6 +15,10 @@ Implementación orientada a objetos del clásico juego **Tres en Raya**, desarro
 * **Herencia y Polimorfismo:** Jerarquía de `Jugador` (`JugadorHumano` y `JugadorCPU`).
 * **Patrón Strategy:** Desacoplamiento de la inteligencia artificial mediante la interfaz `EstrategiaCPU` (`EstrategiaAleatoria` para modo fácil y `EstrategiaMinimax` para modo difícil).
 * **Arquitectura desacoplada:** El paquete `model` no tiene ninguna dependencia de `javafx`, permitiendo probar toda la lógica mediante JUnit 5.
+
+## Códigos de posición
+
+El modelo también acepta los códigos de casilla del proyecto original (`SI`, `SC`, `SD`, `CI`, `CC`, `CD`, `II`, `IC`, `ID`) mediante `Coordenada.desdeCodigo("CC")`.
 
 ## Modos de Juego
 
